@@ -1,6 +1,6 @@
 Welcome to the sonnydonaldson-game-assets wiki!
 
-working with Jacob
+working with Jacob 
 
 ## Overview
 
@@ -14,30 +14,30 @@ the end users that i am trying to target is the people playing my game the game 
 
 
 - Parry attacks 
-    - Spec1
-    - Spec2
-    - Spec3
+    - two different states of parrying (physical and ranged) 
+    - punshment for missing 
+    - perfect parry (when the first frame of the parry hits the attack all the others are just normal parrying)
 - point tracker system 
-    - Spec1
-    - Spec2
-    - Spec3
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - points are you health 
+    - points go down over time 
+    - missing enemies loses you points and doing cool shit gets you more points 
+- different weapons 
+    - can switch between weapons 
+    - different verations of the same WEAPONS 
+    - aulternat fire for some weapons  
 
 
 ## Implications
 
 ### Aesthetics
->Aesthetics is...and is important in my project because…
+>Aesthetics is how good something looks and is important in my project because it can elevate how good a game is and it can be helpful if you game needs you to see stuff because you can make stuff stand out 
 
->I will address this by...
+>I will address this by getting people opinions on what looks good and fits in with everything else 
 
 ### Functionality
->Functionality is...and is important in my project because…
+>Functionality is does the function it trys to do work and is important in my project because with out it my project would not work at all
 
->I will address this by...
+>I will address this by making sure everything works and getting peoples feed back on it 
 
 ### Usability
 >Usability is...and is important in my project because…
