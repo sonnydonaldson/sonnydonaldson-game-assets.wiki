@@ -40,7 +40,7 @@ the end users that i am trying to target is the people playing my game the game 
 >I will address this by making sure everything works and getting peoples feed back on it as well as playing it for my self. from this imformation i will change what doesn't work and make stuff that does work or that they like better. make sure the code is effectet and testing them as i make it. 
 
 ### Usability
->Usability is...and is important in my project because  and it can be helpful if you game needs you to see stuff because you can make stuff stand out 
+>Usability is how well it feels to use and how well  and is important in my project because it can be helpful if you game needs you to see stuff because you can make stuff stand out 
 
 >I will address this by...
 
