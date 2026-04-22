@@ -24,7 +24,8 @@ the end users that i am trying to target is the people playing my game the game 
 - good texturing 
     - the texturing fits well
     - it looks good for the chest 
-    - 
+    - looks kind of steampunk 
+    - little bit worn or not working perfelcty?
 
 
 ## Implications
@@ -40,11 +41,11 @@ the end users that i am trying to target is the people playing my game the game 
 >I will address this by making sure everything works and getting peoples feed back on it as well as playing it for my self. from this imformation i will change what doesn't work and make stuff that does work or that they like better. make sure the code is effectet and testing them as i make it. 
 
 ### Usability
->Usability is how well it feels to use and how well  and is important in my project because it can be helpful if you game needs you to see stuff because you can make stuff stand out 
+>Usability is how well it feels to use and how well  and is important in my project because it can be helpful if you game needs you to see stuff because you can make stuff stand out or if you want to chealy diffefine something 
 
->I will address this by...
+>I will address this by looking at the chest and making sure i can guess what the chest is used for like it is not too compulcated and i will make sure it is compatable with other softwares 
 
 ### Intellectual Property
->Usability is...and is important in my project because…
+>Intellectual is the person who's owns the thing like copywriting and is important in my project because you can get copywrited and have the thing that you made get taken down and i don't want that to happen
 
->I will address this by...
+>I will address this by making all the stuff my self and then if i need something i can't make i will get premmession form the person that made it so i can use it 
