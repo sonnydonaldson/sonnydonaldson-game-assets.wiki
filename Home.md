@@ -48,4 +48,4 @@ the end users that i am trying to target is the people playing my game the game 
 ### Intellectual Property
 >Intellectual is the person who's owns the thing like copywriting and is important in my project because you can get copywrited and have the thing that you made get taken down and i don't want that to happen
 
->I will address this by making all the stuff my self and then if i need something i can't make i will get premmession form the person that made it so i can use it 
+>I will address this by making all the stuff my self and then if i need something i can't make i will get premmession form the person that made it so i can use it and putting there names in the credits 
